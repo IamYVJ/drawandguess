@@ -1,0 +1,11 @@
+{
+  "name": "drawandguess",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test-engine.mjs",
+    "serve": "python -m http.server 8000",
+    "words:extract": "node scripts/extract-words.mjs",
+    "words:check": "node scripts/check-words.mjs"
+  }
+}

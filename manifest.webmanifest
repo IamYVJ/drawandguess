@@ -1,0 +1,12 @@
+{
+  "name": "Draw & Guess",
+  "short_name": "Draw&Guess",
+  "description": "A team drawing and guessing party game, hosted from your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111113",
+  "theme_color": "#111113",
+  "icons": [{ "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
